@@ -1,0 +1,26 @@
+﻿# Python
+env/
+.venv/
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+*.log
+
+# Secrets
+.env
+.env.*
+
+# React / Node
+frontend/node_modules/
+node_modules/
+dist/
+build/
+.vite/
+
+# If you REALLY don't want to push package files
+frontend/package.json
+frontend/package-lock.json
+frontend/yarn.lock
+frontend/pnpm-lock.yaml
